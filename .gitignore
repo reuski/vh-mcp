@@ -1,0 +1,7 @@
+/.devenv/
+/devenv.nix
+/devenv.lock
+/.direnv/
+/.envrc
+/.env
+/.pi/
