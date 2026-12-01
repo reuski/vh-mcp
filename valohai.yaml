@@ -1,0 +1,5 @@
+- step:
+    name: forecast
+    image: python:3.12-slim
+    command:
+      - python forecast.py
